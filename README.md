@@ -2,13 +2,13 @@
 
 ## 배포·정비 (2026-12-21)
 
-- GitHub `seosan-info/goseong` 공개 저장소 개통 · GitHub Pages(`main /`) 활성화 · `https://seosan-info.github.io/goseong/`
+- GitHub `seosan-info/goseong` 공개 저장소 개통 · GitHub Pages(`main /`) 활성화 · `https://today-local.com/goseong/`
 - `index.html` 인라인 DATA 를 `data/*.json` 으로 외부화(2MB 이하 경량화), `tools/gen_guide.py` 가 `data/*.json` 을 읽도록 패치
 - 지도: Leaflet/OSM 제거 → NAVER Maps API v3(`ncpKeyId=rsoqu5pd31`), `naverBusUrl` 모바일(`m.map.naver.com/bus/search`)·PC 분기
 - 9번째 탭 `🎁 무료퀴즈`(free-quiz 링크)로 통일, 2026-12-21 기준 만료 할인·종료 축제 정리·신규 할인 반영
 
 
-경남 고성군 생활정보 — https://seosan-info.github.io/goseong/
+경남 고성군 생활정보 — https://today-local.com/goseong/
 
 - 병의원·약국 / 마트·편의 / 운동·체육 / 놀이터·키즈 / 아이 나들이 / 축제·공연 / 내주변할인 / 버스·시외 / 🎁 무료퀴즈
 - 병의원·약국: 카카오맵 공개 자료 + 진료과목·영업시간 표기 교차확인 (97곳)
